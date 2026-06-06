@@ -1,0 +1,36 @@
+<section id="experience" class="section">
+  <div class="floating-shape shape-cube"></div>
+  <div class="floating-shape shape-diamond"></div>
+  <div class="container">
+    <h2 class="section-title">Experience</h2>
+    <p class="section-subtitle">My professional journey and internships</p>
+
+    <div class="exp-grid">
+      @for (exp of experiences; track exp.role) {
+        <div class="exp-card card" [style.--card-color]="exp.color">
+          <div class="exp-top">
+            <div class="exp-logo" [style.border-color]="exp.color + '44'">
+              <img [src]="exp.logo" [alt]="exp.company" />
+            </div>
+            <div class="exp-info">
+              <h3>{{ exp.role }}</h3>
+              <span class="exp-company">{{ exp.company }}</span>
+            </div>
+            <span class="exp-type" [class.fulltime]="exp.type === 'Full-time'">{{ exp.type }}</span>
+          </div>
+
+          <div class="exp-meta">
+            <span>📍 {{ exp.location }}</span>
+            <span>📅 {{ exp.period }}</span>
+          </div>
+
+          <ul class="exp-points">
+            @for (point of exp.points; track point) {
+              <li>{{ point }}</li>
+            }
+          </ul>
+        </div>
+      }
+    </div>
+  </div>
+</section>

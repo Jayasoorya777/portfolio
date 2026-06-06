@@ -1,0 +1,39 @@
+<section id="education" class="section">
+  <div class="floating-shape shape-ring"></div>
+  <div class="floating-shape shape-cube-sm"></div>
+  <div class="container">
+    <h2 class="section-title">Education</h2>
+    <p class="section-subtitle">My academic journey and foundation</p>
+
+    <div class="edu-list">
+      @for (edu of educations; track edu.degree) {
+        <div class="edu-item">
+          <div class="edu-dot" [style.background]="edu.color" [style.box-shadow]="'0 0 10px ' + edu.color + '88'">
+            {{ edu.icon }}
+          </div>
+          <div class="card edu-card">
+            <div class="edu-left">
+              <h3 class="edu-degree">{{ edu.degree }}</h3>
+              <div class="edu-institution">🏛️ {{ edu.institution }}</div>
+              <div class="edu-period">📅 {{ edu.period }}</div>
+              @if (edu.courses.length > 0) {
+                <div class="courses">
+                  <span class="courses-label">Relevant Coursework</span>
+                  <div class="course-tags">
+                    @for (c of edu.courses; track c) {
+                      <span class="tag">{{ c }}</span>
+                    }
+                  </div>
+                </div>
+              }
+            </div>
+            <div class="edu-right">
+              <span class="edu-grade">{{ edu.grade }}</span>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+
+  </div>
+</section>

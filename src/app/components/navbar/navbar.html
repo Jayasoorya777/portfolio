@@ -1,0 +1,23 @@
+<nav [class.scrolled]="isScrolled">
+  <div class="nav-container">
+    <div class="logo" (click)="scrollTo('#hero')">
+      <span class="logo-text">Portfolio</span>
+      <span class="logo-dot"></span>
+    </div>
+
+    <ul class="nav-links" [class.open]="menuOpen">
+      @for (link of navLinks; track link.label) {
+        <li><a (click)="scrollTo(link.href)">{{ link.label }}</a></li>
+      }
+    </ul>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" (click)="toggleTheme.emit()" [attr.aria-label]="isDark ? 'Switch to light' : 'Switch to dark'">
+        @if (isDark) { 🌙 } @else { ☀️ }
+      </button>
+      <button class="hamburger" (click)="menuOpen = !menuOpen" [class.active]="menuOpen">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>

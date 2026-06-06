@@ -1,0 +1,50 @@
+<section id="about" class="section">
+  <div class="floating-shape shape-cube"></div>
+  <div class="floating-shape shape-ring"></div>
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-subtitle">A passionate engineer blending hardware and software</p>
+
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="avatar-ring">
+          <div class="avatar">JV</div>
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+          <div class="orbit-dot dot-1"></div>
+          <div class="orbit-dot dot-2"></div>
+        </div>
+      </div>
+
+      <div class="about-text">
+        <h3>Hello, I'm Jayasoorya 👋</h3>
+        <p>
+          Currently serving as a <strong>Senior Analyst at Capgemini, Bengaluru</strong>, building full-stack applications with Angular & .NET, engineering AI-powered code migration tools, and leveraging Azure Cloud Services for enterprise-scale deployment.
+        </p>
+        <p>
+          Academically rooted at <strong>Vellore Institute of Technology, Chennai</strong>, with a B.Tech in Electronics & Communication Engineering — driven by a deep passion for converging hardware intelligence with software innovation, across embedded systems, VLSI, and modern application development.
+        </p>
+        <p>
+          Backed by hands-on research and industry exposure through internships at <strong>DRDO</strong> in optoelectronics and photonic systems, the <strong>Indian Meteorological Observatory</strong> in sensor-driven weather data analysis, and <strong>D-Rube Labs</strong> in precision electronics circuit design.
+        </p>
+
+        <div class="highlights">
+          @for (h of highlights; track h.label) {
+            <div class="highlight-card">
+              <span class="h-icon">{{ h.icon }}</span>
+              <div>
+                <span class="h-label">{{ h.label }}</span>
+                <span class="h-value">{{ h.value }}</span>
+              </div>
+            </div>
+          }
+        </div>
+
+        <div class="about-links">
+          <a href="mailto:jayasoorya213@gmail.com" class="btn btn-primary">📧 Email Me</a>
+          <a href="https://linkedin.com/in/jayasoorya-v-760995198" target="_blank" class="btn btn-outline">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

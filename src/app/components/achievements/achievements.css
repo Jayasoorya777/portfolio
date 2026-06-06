@@ -1,0 +1,94 @@
+.sub-heading {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.ach-section { margin-bottom: 40px; }
+
+.ach-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 16px;
+}
+
+.ach-card { display: flex; gap: 16px; align-items: flex-start; }
+
+.ach-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  flex-shrink: 0;
+}
+
+.ach-card h4 { font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 5px; }
+.ach-card p  { font-size: 0.82rem; color: var(--text-secondary); line-height: 1.6; }
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.cert-card { position: relative; overflow: hidden; padding-bottom: 18px; }
+
+.cert-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.cert-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1rem;
+  font-weight: 800;
+  color: white;
+  letter-spacing: -0.5px;
+  flex-shrink: 0;
+}
+
+.cert-code {
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-size: 0.65rem;
+  font-weight: 800;
+  background: var(--cert-color, var(--accent));
+  color: white;
+  letter-spacing: 0.5px;
+}
+
+.cert-card h4 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 5px;
+  line-height: 1.4;
+}
+
+.cert-issuer { font-size: 0.75rem; color: var(--text-muted); }
+
+.cert-bar {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--cert-color, var(--accent));
+}
+
+@media (max-width: 768px) {
+  .ach-grid { grid-template-columns: 1fr; }
+  .cert-grid { grid-template-columns: repeat(2,1fr); }
+}
+
+@media (max-width: 480px) { .cert-grid { grid-template-columns: 1fr; } }

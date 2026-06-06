@@ -1,0 +1,44 @@
+<section id="achievements" class="section">
+  <div class="floating-shape shape-torus"></div>
+  <div class="floating-shape shape-pyramid"></div>
+  <div class="container">
+    <h2 class="section-title">Achievements & Certifications</h2>
+    <p class="section-subtitle">Recognition and professional credentials</p>
+
+    <div class="ach-section">
+      <h3 class="sub-heading">🏆 Achievements</h3>
+      <div class="ach-grid">
+        @for (ach of achievements; track ach.title) {
+          <div class="ach-card card">
+            <div class="ach-icon" [style.background]="ach.color + '22'" [style.box-shadow]="'0 0 20px ' + ach.color + '44'">
+              {{ ach.icon }}
+            </div>
+            <div>
+              <h4>{{ ach.title }}</h4>
+              <p>{{ ach.description }}</p>
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+
+    <div class="cert-section">
+      <h3 class="sub-heading">📜 Certifications</h3>
+      <div class="cert-grid">
+        @for (cert of certifications; track cert.title) {
+          <div class="cert-card card" [style.--cert-color]="cert.color">
+            <div class="cert-top">
+              <div class="cert-logo" [style.background]="cert.color">
+                {{ cert.initials }}
+              </div>
+              <span class="cert-code">{{ cert.code }}</span>
+            </div>
+            <h4>{{ cert.title }}</h4>
+            <span class="cert-issuer">Issued by {{ cert.issuer }}</span>
+            <div class="cert-bar"></div>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>
