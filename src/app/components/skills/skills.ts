@@ -27,7 +27,7 @@ export class Skills {
     {
       category: 'Tools & Software',
       icon: '🔧',
-      color: '#ff6584',
+      color: '#6c63ff',
       skills: [
         { name: 'Visual Studio Code', level: 75 },
         { name: 'Azure SandBox', level: 75 },
@@ -41,7 +41,7 @@ export class Skills {
     {
       category: 'Cloud & Platforms',
       icon: '☁️',
-      color: '#43e97b',
+      color: '#6c63ff',
       skills: [
         { name: 'Azure Fundamentals', level: 85 },
         { name: 'Azure AI Services', level: 80 },
@@ -53,7 +53,7 @@ export class Skills {
     {
       category: 'Domain Concepts',
       icon: '🔬',
-      color: '#f9ca24',
+      color: '#6c63ff',
       skills: [
         { name: 'IoT Integration', level: 80 },
         { name: 'Embedded System Design', level: 82 },

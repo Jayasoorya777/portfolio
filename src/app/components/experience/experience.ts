@@ -31,7 +31,7 @@ export class Experience {
       period: 'February 2025',
       type: 'Internship',
       logo: 'logos/drube.png',
-      color: '#ff6584',
+      color: '#6c63ff',
       points: [
         'Designed and implemented circuit boards for electronic devices ensuring functionality and compliance with industry standards.',
         'Collaborated with cross-functional teams to troubleshoot hardware issues, enhancing product performance.'
@@ -44,7 +44,7 @@ export class Experience {
       period: 'July 2024',
       type: 'Internship',
       logo: 'logos/drdo.png',
-      color: '#43e97b',
+      color: '#6c63ff',
       points: [
         'Worked with optoelectronic devices in photonics to design, develop, and test high-performance optical systems.',
         'Collaborated with cross-functional teams to optimize performance and ensure industry-standard compliance.'
@@ -57,7 +57,7 @@ export class Experience {
       period: 'September 2023',
       type: 'Internship',
       logo: 'logos/imd.png',
-      color: '#f9ca24',
+      color: '#6c63ff',
       points: [
         'Analyzed meteorological data from sensors using statistical analysis and visualization for weather forecasting Meteoplot.',
         'Assisted in developing computer models to enhance prediction accuracy.'
